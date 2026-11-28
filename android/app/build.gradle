@@ -1,0 +1,78 @@
+plugins {
+    id 'com.android.application'
+}
+
+// Firma de release opcional: crea keystore.properties junto a este proyecto (ver LEEME-APK.md)
+def ksFile = rootProject.file('keystore.properties')
+def ks = new Properties()
+if (ksFile.exists()) { ks.load(new FileInputStream(ksFile)) }
+
+android {
+    namespace 'com.michi.aventura'
+    compileSdk 36
+
+    defaultConfig {
+        applicationId 'com.alqenix.michiaventura'
+        minSdk 26
+        targetSdk 36
+        versionCode 4
+        versionName '1.0.3'
+
+        // ===== AdMob =====
+        // IDs de PRUEBA de Google (solo debug). Los reales están en buildTypes.release.
+        manifestPlaceholders = [admobAppId: 'ca-app-pub-3940256099942544~3347511713']
+        buildConfigField 'String', 'ADMOB_BANNER_ID', '"ca-app-pub-3940256099942544/6300978111"'
+        buildConfigField 'String', 'ADMOB_INTERSTITIAL_ID', '"ca-app-pub-3940256099942544/1033173712"'
+        buildConfigField 'String', 'ADMOB_REWARDED_ID', '"ca-app-pub-3940256099942544/5224354917"'
+    }
+
+    buildFeatures {
+        buildConfig true
+    }
+
+    // Java 17
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    signingConfigs {
+        if (ksFile.exists()) {
+            release {
+                storeFile rootProject.file(ks['storeFile'])
+                storePassword ks['storePassword']
+                keyAlias ks['keyAlias']
+                keyPassword ks['keyPassword']
+            }
+        }
+    }
+
+    buildTypes {
+        debug {
+            // se instala al lado de la versión de Google Play (no la reemplaza) para probar en el teléfono
+            applicationIdSuffix '.debug'
+            versionNameSuffix '-debug'
+        }
+        release {
+            minifyEnabled false
+            // Sin keystore.properties, el release se firma con la clave debug para que se pueda instalar
+            signingConfig ksFile.exists() ? signingConfigs.release : signingConfigs.debug
+            // ===== AdMob REAL (cuenta alqenix, app "Michi Aventura") =====
+            // Solo en release: las compilaciones debug siguen con los IDs de prueba (defaultConfig)
+            // para no generar clics inválidos al probar en el teléfono.
+            manifestPlaceholders = [admobAppId: 'ca-app-pub-7768094116195335~7055088733']
+            buildConfigField 'String', 'ADMOB_BANNER_ID', '"ca-app-pub-7768094116195335/2020760610"'
+            buildConfigField 'String', 'ADMOB_INTERSTITIAL_ID', '"ca-app-pub-7768094116195335/8450437591"'
+            buildConfigField 'String', 'ADMOB_REWARDED_ID', '"ca-app-pub-7768094116195335/8666060019"'
+        }
+    }
+
+    lint {
+        abortOnError false
+    }
+}
+
+dependencies {
+    implementation 'com.google.android.gms:play-services-ads:25.5.0'
+    implementation 'com.google.android.ump:user-messaging-platform:3.2.0'
+}

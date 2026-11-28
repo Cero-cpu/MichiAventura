@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#0c1236">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="color-scheme" content="dark">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="description" content="Michi Aventura: plataformas pixel art con 15 mundos">
+<link rel="icon" href="data:,">
+<title>Michi Aventura</title>
+<style>
+@font-face{font-family:"Press Start 2P";src:url(data:font/woff2;base64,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) format("woff2");font-display:block}
+:root{--bg:#0c1236;--u:2px;--w:rgba(255,255,255,.72);--wf:rgba(255,255,255,.95);--glass:rgba(12,22,60,.42);--bs:clamp(66px,17vh,92px);box-sizing:border-box}
+#safe{position:fixed;visibility:hidden;pointer-events:none;padding:0 env(safe-area-inset-right,0px) 0 env(safe-area-inset-left,0px)}
+html,body{margin:0;height:100%;overflow:hidden;background:#0b1030;overscroll-behavior:none;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent;font-family:"Press Start 2P",monospace;color:#fff}
+#g{position:fixed;top:0;bottom:0;left:env(safe-area-inset-left,0px);right:env(safe-area-inset-right,0px);padding-top:env(safe-area-inset-top,0px);box-sizing:border-box;display:flex;justify-content:center;align-items:flex-start;overflow:hidden}
+.land #g{align-items:center;left:0;right:0;padding-top:0}
+.apk #hint{display:none}
+canvas{display:block;image-rendering:pixelated;image-rendering:crisp-edges;touch-action:none;background:#0c1236}
+#fx{background:transparent;position:fixed;inset:0;width:100vw;height:100vh;pointer-events:none;image-rendering:pixelated;image-rendering:crisp-edges;z-index:9}
+/* botones: pixel art blanco translúcido (esquinas cortadas con box-shadow, sin blur) */
+#top button,.b{position:relative;border:0;border-radius:0;padding:0;margin:0;display:grid;place-items:center;cursor:pointer;color:#fff;font-family:inherit;image-rendering:pixelated;
+background:var(--glass);
+box-shadow:0 calc(var(--u)*-1) 0 0 var(--w),0 var(--u) 0 0 var(--w),calc(var(--u)*-1) 0 0 0 var(--w),var(--u) 0 0 0 var(--w),inset 0 var(--u) 0 0 rgba(255,255,255,.16),inset 0 calc(var(--u)*-1) 0 0 rgba(0,0,0,.16);
+transition:background .09s,transform .09s,box-shadow .09s,opacity .2s}
+.b.fade{opacity:.28}
+#top button::after,.b::after{content:"";position:absolute;inset:6px;pointer-events:none;opacity:0;
+background:linear-gradient(#fff,#fff) 0 0/3px 3px no-repeat,linear-gradient(#fff,#fff) 100% 0/3px 3px no-repeat,linear-gradient(#fff,#fff) 0 100%/3px 3px no-repeat,linear-gradient(#fff,#fff) 100% 100%/3px 3px no-repeat}
+#top button:active,.b.on{background:rgba(255,255,255,.42);transform:scale(.93);box-shadow:0 calc(var(--u)*-1) 0 0 var(--wf),0 var(--u) 0 0 var(--wf),calc(var(--u)*-1) 0 0 0 var(--wf),var(--u) 0 0 0 var(--wf),inset 0 var(--u) 0 0 rgba(255,255,255,.5),inset 0 calc(var(--u)*-1) 0 0 rgba(255,255,255,.12)}
+#top{position:fixed;top:calc(env(safe-area-inset-top,0px) + var(--u)*3);right:calc(env(safe-area-inset-right,0px) + var(--u)*4);display:flex;gap:calc(var(--u)*4);z-index:5}
+#top button{width:calc(var(--u)*19);height:calc(var(--u)*15)}
+#top button::before{content:"";position:absolute;inset:-8px -4px}/* zona táctil más grande que el dibujo */
+#top svg{width:calc(var(--u)*12);height:calc(var(--u)*10);fill:currentColor;shape-rendering:crispEdges;filter:drop-shadow(1px 1px 0 rgba(10,24,76,.55))}
+.mute .w{display:none}
+.x{display:none}.mute .x{display:inline}
+#bp.pz .pa{display:none}#bp .pl{display:none}#bp.pz .pl{display:inline}
+#hint{position:fixed;left:0;right:0;top:56%;padding:0 24px;text-align:center;color:rgba(255,255,255,.85);font-size:8px;line-height:2.2;pointer-events:none;z-index:4;text-shadow:1px 1px 0 rgba(10,24,76,.6)}
+#hint svg{display:block;margin:0 auto 14px;width:44px;height:44px;fill:#fff;shape-rendering:crispEdges;animation:rot 2.6s steps(6) infinite;filter:drop-shadow(2px 2px 0 rgba(10,24,76,.5))}
+@keyframes rot{0%,20%{transform:rotate(0)}60%,100%{transform:rotate(-90deg)}}
+.land #hint{display:none}
+#pad{position:fixed;left:env(safe-area-inset-left,0px);right:env(safe-area-inset-right,0px);bottom:0;display:none;justify-content:space-between;align-items:flex-end;padding:0 max(26px,calc(env(safe-area-inset-left,0px) + 14px)) max(24px,calc(env(safe-area-inset-bottom,0px) + 14px));pointer-events:none;z-index:5}
+@media (pointer:coarse){#pad{display:flex}}
+#pad>*{pointer-events:auto;touch-action:none}
+#dp{display:flex;gap:18px}
+.b{width:var(--bs);height:var(--bs)}
+.b svg{width:44%;height:44%;fill:#fff;shape-rendering:crispEdges;filter:drop-shadow(2px 2px 0 rgba(10,24,76,.55))}
+#bj{width:calc(var(--bs)*1.3);height:calc(var(--bs)*1.3);grid-auto-flow:row;align-content:center;gap:6px;font-size:8px;letter-spacing:0;text-shadow:1px 1px 0 rgba(10,24,76,.6)}
+#bj svg{width:calc(var(--bs)*.5);height:calc(var(--bs)*.4);margin:0 auto}
+.menu #pad{display:none!important}
+.menu #bp{visibility:hidden}
+@media (prefers-reduced-motion:reduce){#hint svg{animation:none}}
+
+/* ===== Panel INFO: privacidad, términos y créditos — mismo estilo que la UI del lienzo ===== */
+#info{position:fixed;inset:0;z-index:20;display:flex;align-items:center;justify-content:center;padding:calc(env(safe-area-inset-top,0px) + var(--u)*6) calc(env(safe-area-inset-right,0px) + var(--u)*8) calc(env(safe-area-inset-bottom,0px) + var(--u)*6) calc(env(safe-area-inset-left,0px) + var(--u)*8);background:rgba(10,18,52,.3);touch-action:auto}
+#info[hidden]{display:none}
+#info .ip{position:relative;width:min(720px,100%);max-height:100%;display:flex;flex-direction:column;background:rgba(12,22,60,.9);color:#fff;
+box-shadow:0 calc(var(--u)*-1) 0 0 var(--w),0 var(--u) 0 0 var(--w),calc(var(--u)*-1) 0 0 0 var(--w),var(--u) 0 0 0 var(--w),inset 0 var(--u) 0 0 rgba(255,255,255,.16),inset 0 calc(var(--u)*-1) 0 0 rgba(0,0,0,.16)}
+#info .ih{display:flex;align-items:center;gap:10px;padding:calc(var(--u)*6) calc(var(--u)*6) calc(var(--u)*3) calc(var(--u)*8)}
+#info .ih h1{flex:1;margin:0;font-size:calc(var(--u)*8);line-height:1;color:#fff;text-shadow:var(--u) var(--u) 0 rgba(10,24,76,.55)}
+#info .it{display:flex;gap:calc(var(--u)*4);padding:calc(var(--u)*2) calc(var(--u)*8) calc(var(--u)*5);flex-wrap:wrap}
+#info button{font-family:inherit;color:rgba(255,255,255,.75);border:0;border-radius:0;cursor:pointer;background:rgba(12,22,60,.42);font-size:calc(var(--u)*6);line-height:1;padding:calc(var(--u)*4) calc(var(--u)*6);text-shadow:var(--u) var(--u) 0 rgba(10,24,76,.55);
+box-shadow:0 calc(var(--u)*-1) 0 0 rgba(255,255,255,.45),0 var(--u) 0 0 rgba(255,255,255,.45),calc(var(--u)*-1) 0 0 0 rgba(255,255,255,.45),var(--u) 0 0 0 rgba(255,255,255,.45),inset 0 var(--u) 0 0 rgba(255,255,255,.16)}
+#info button[aria-selected=true],#info button:active{color:#fff;background:linear-gradient(rgba(255,255,255,.12) 50%,transparent 50%),rgba(12,22,60,.5);
+box-shadow:0 calc(var(--u)*-1) 0 0 #fff,0 var(--u) 0 0 #fff,calc(var(--u)*-1) 0 0 0 #fff,var(--u) 0 0 0 #fff,inset 0 var(--u) 0 0 rgba(255,255,255,.3)}
+#info .ix{width:calc(var(--u)*15);height:calc(var(--u)*15);padding:0;font-size:calc(var(--u)*8);color:#fff}
+#info .ib{overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;padding:calc(var(--u)*2) calc(var(--u)*8) calc(var(--u)*6);font:max(8px,calc(var(--u)*4))/2.2 "Press Start 2P",monospace;text-shadow:calc(var(--u)*.5) calc(var(--u)*.5) 0 rgba(10,24,76,.55);user-select:text;-webkit-user-select:text;scrollbar-width:thin;scrollbar-color:rgba(255,255,255,.5) transparent}
+#info .ib h2{font-family:"Press Start 2P",monospace;font-size:calc(var(--u)*5);line-height:1.6;color:#fff;margin:calc(var(--u)*8) 0 calc(var(--u)*3);text-shadow:var(--u) var(--u) 0 rgba(10,24,76,.55)}
+#info .ib h2:first-child{margin-top:calc(var(--u)*2)}
+#info .ib p,#info .ib li{margin:0 0 calc(var(--u)*5);color:rgba(255,255,255,.82)}
+#info b,#info strong{font-weight:normal;color:#fff}
+#info .ib ul{margin:0 0 8px;padding-left:20px}
+#info .ib .dt{color:rgba(255,255,255,.55)}
+#info .ib a,#info .if a{color:#8be8ff}
+#info .if{padding:calc(var(--u)*4) calc(var(--u)*8) calc(var(--u)*6);font:max(8px,calc(var(--u)*4))/2.2 "Press Start 2P",monospace;color:rgba(255,255,255,.7);text-shadow:calc(var(--u)*.5) calc(var(--u)*.5) 0 rgba(10,24,76,.55);border-top:var(--u) solid rgba(255,255,255,.16)}
+</style>
+</head>
+<body>
+<script>if(/; wv\)|Version\/[\d.]+ Chrome/.test(navigator.userAgent)&&/Android/.test(navigator.userAgent))document.body.classList.add('apk')</script>
+<div id="safe"></div><div id="g"><canvas id="c" width="260" height="176"></canvas></div>
+<canvas id="fx"></canvas>
+<div id="top">
+<button id="bp" aria-label="Pausa"><svg viewBox="0 0 12 10"><g class="pa"><rect x="3" y="1" width="2" height="8"/><rect x="7" y="1" width="2" height="8"/></g><g class="pl"><rect x="3" y="1" width="1" height="8"/><rect x="4" y="2" width="1" height="6"/><rect x="5" y="3" width="1" height="4"/><rect x="6" y="4" width="1" height="2"/></g></svg></button>
+<button id="bs" aria-label="Sonido"><svg viewBox="0 0 12 10"><rect x="1" y="3" width="2" height="4"/><rect x="3" y="2" width="1" height="6"/><rect x="4" y="1" width="1" height="8"/><g class="w"><rect x="6" y="4" width="1" height="2"/><rect x="8" y="3" width="1" height="4"/><rect x="10" y="2" width="1" height="6"/></g><g class="x"><rect x="6" y="3" width="1" height="1"/><rect x="7" y="4" width="1" height="1"/><rect x="8" y="5" width="1" height="1"/><rect x="9" y="6" width="1" height="1"/><rect x="10" y="7" width="1" height="1"/><rect x="10" y="3" width="1" height="1"/><rect x="9" y="4" width="1" height="1"/><rect x="7" y="6" width="1" height="1"/><rect x="6" y="7" width="1" height="1"/></g></svg></button>
+</div>
+<div id="hint"><svg viewBox="0 0 8 12"><path d="M1 0h6v12H1zM2 1v8h4V1zM3 10h2v1H3z" fill-rule="evenodd"/></svg>GIRA EL TELEFONO<br>PARA JUGAR MEJOR</div>
+<div id="pad"><div id="dp"><div class="b" id="bl"><svg viewBox="0 0 8 10"><path d="M5 0h2v1h-1v1H5v1H4v1H3v2h1v1h1v1h1v1h1v1H5V9H4V8H3V7H2V6H1V4h1V3h1V2h1V1h1z"/></svg></div><div class="b" id="br"><svg viewBox="0 0 8 10"><path d="M3 0H1v1h1v1h1v1h1v1h1v2H4v1H3v1H2v1H1v1h2V9h1V8h1V7h1V6h1V4H7V3H6V2H5V1H4V0z"/></svg></div></div><div class="b" id="bj"><svg viewBox="0 0 10 8"><path d="M5 0h1v1h1v1h1v1h1v1h1v1H9V4H8V3H7V2H6V1H5v1H4v1H3v1H2v1H1v1H0V4h1V3h1V2h1V1h1V0z" transform="translate(0 1)"/></svg>SALTAR</div></div>
+<script src="levels.js"></script>
+<script src="game.js"></script>
+<script>
+/* Partículas blancas pixel art sobre los controles táctiles + ajustes móviles */
+(()=>{const c=document.getElementById('fx'),x=c.getContext('2d'),PX=3,P=[];let gw=0,gh=0,run=0,t0=0;
+const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+function size(){gw=Math.ceil(innerWidth/PX);gh=Math.ceil(innerHeight/PX);c.width=gw;c.height=gh}size();addEventListener('resize',size);
+function add(px,py,vx,vy,l,big,amb){P.push({x:px/PX,y:py/PX,vx,vy,l,m:l,big,amb});if(!run){run=1;requestAnimationFrame(tk)}}
+function burst(cx,cy,n){for(let i=0;i<n;i++){const a=Math.random()*6.283,v=.35+Math.random()*1.1;add(cx,cy,Math.cos(a)*v,Math.sin(a)*v-.3,20+Math.random()*18,Math.random()<.3)}}
+function tk(){x.clearRect(0,0,gw,gh);for(const q of P){q.x+=q.vx;q.y+=q.vy;if(!q.amb)q.vy+=.03;q.l--;const k=q.l/q.m,al=q.amb?Math.sin(Math.PI*(1-k))*.85:Math.min(1,k*1.6);if(al<=.04)continue;
+const X=Math.round(q.x),Y=Math.round(q.y);x.fillStyle='rgba(255,255,255,'+al.toFixed(2)+')';x.fillRect(X,Y,1,1);
+if(q.big){x.fillStyle='rgba(255,255,255,'+(al*.6).toFixed(2)+')';x.fillRect(X-1,Y,1,1);x.fillRect(X+1,Y,1,1);x.fillRect(X,Y-1,1,1);x.fillRect(X,Y+1,1,1)}}
+for(let i=P.length-1;i>=0;i--)if(P[i].l<=0)P.splice(i,1);
+if(P.length)requestAnimationFrame(tk);else{run=0;x.clearRect(0,0,gw,gh)}}
+addEventListener('pointerdown',e=>{const b=e.target.closest&&e.target.closest('.b,#top button');if(!b)return;const r=b.getBoundingClientRect();burst(r.left+r.width/2,r.top+r.height/2,16);burst(e.clientX,e.clientY,6)},true);
+if(!reduce)setInterval(()=>{if(document.hidden)return;
+const bs=[...document.querySelectorAll('.b,#top button')].filter(b=>b.offsetParent&&getComputedStyle(b).visibility!=='hidden'&&b.getBoundingClientRect().width>0);
+if(bs.length&&P.length<60){const b=bs[Math.random()*bs.length|0],r=b.getBoundingClientRect();add(r.left+3+Math.random()*(r.width-6),r.top+3+Math.random()*(r.height-6),(Math.random()-.5)*.14,-.1-Math.random()*.2,36+Math.random()*30,Math.random()<.25,1)}
+if(!document.body.classList.contains('land')&&P.length<60)add(Math.random()*innerWidth,Math.random()*innerHeight,(Math.random()-.5)*.1,-.05-Math.random()*.12,100+Math.random()*80,Math.random()<.15,1)},170);
+/* en vertical: botones y aviso bajo el juego, no encima */
+const cv=document.getElementById('c'),top=document.getElementById('top'),hint=document.getElementById('hint');
+function fit(){const land=document.body.classList.contains('land'),r=cv.getBoundingClientRect();
+if(land){top.style.top='';hint.style.top='';return}
+top.style.top=Math.round(r.bottom+14)+'px';hint.style.top=Math.round(r.bottom+82)+'px'}
+addEventListener('resize',()=>setTimeout(fit,200));addEventListener('orientationchange',()=>setTimeout(fit,300));setTimeout(fit,50);setInterval(fit,1000);
+})();
+</script>
+
+<div id="info" hidden role="dialog" aria-modal="true" aria-labelledby="ih1">
+<div class="ip">
+<div class="ih"><h1 id="ih1">INFORMACION</h1><button class="ix" id="ixc" aria-label="Cerrar">X</button></div>
+<div class="it" role="tablist">
+<button role="tab" data-t="priv" aria-selected="true">PRIVACIDAD</button>
+<button role="tab" data-t="term" aria-selected="false">TERMINOS</button>
+<button role="tab" data-t="cred" aria-selected="false">CREDITOS</button>
+</div>
+<div class="ib" id="ibd">
+<section data-p="priv">
+<h2>POLITICA DE PRIVACIDAD</h2>
+<p class="dt">Vigente desde el 28 de noviembre de 2026</p>
+<p>Michi Aventura se puede jugar sin conexión. <b>El juego en sí no recopila datos personales.</b> Para mostrar anuncios usamos <b>Google AdMob</b>, que sí trata algunos datos cuando hay internet (ver "Anuncios").</p>
+<h2>DATOS EN TU TELEFONO</h2>
+<p>Para que puedas continuar tu partida, el juego guarda solo en tu teléfono tu progreso (mundos y estrellas), los peces, tu récord, las skins y tus ajustes. No contienen información personal y nosotros no tenemos acceso a ellos.</p>
+<h2>COPIA DE SEGURIDAD</h2>
+<p>Si tienes activada la copia de seguridad de Android, el sistema puede incluir tu partida en esa copia. La gestiona Google según tu configuración; nosotros no la recibimos.</p>
+<h2>ANUNCIOS (GOOGLE ADMOB)</h2>
+<p>El juego muestra anuncios de Google AdMob: un banner en la portada, anuncios entre niveles y videos opcionales que dan peces. AdMob puede recoger el identificador de publicidad del dispositivo, la dirección IP (ubicación aproximada), información del dispositivo y cómo interactúas con los anuncios, para mostrarlos, medirlos y evitar fraudes. Más información: policies.google.com/technologies/partner-sites</p>
+<p>En la Unión Europea, Reino Unido y Suiza te pedimos tu consentimiento antes. Puedes cambiarlo con el botón "Ajustes de anuncios" de abajo (si aparece), y desactivar la personalización o borrar tu ID de publicidad en Ajustes de Android &gt; Google &gt; Anuncios.</p>
+<h2>PERMISOS</h2>
+<p>Vibración e internet (solo para los anuncios). No pedimos ubicación precisa, cámara, micrófono, contactos ni archivos.</p>
+<h2>COMPRAS</h2>
+<p>No hay compras dentro de la app.</p>
+<h2>EDAD</h2>
+<p>El juego está dirigido a mayores de 13 años y no recopilamos datos de niños de forma consciente.</p>
+<h2>BORRAR TUS DATOS</h2>
+<p>Desinstala el juego o ve a Ajustes &gt; Aplicaciones &gt; Michi Aventura &gt; Almacenamiento &gt; Borrar datos.</p>
+</section>
+<section data-p="term" hidden>
+<h2>TERMINOS DE USO</h2>
+<p class="dt">Vigentes desde el 28 de noviembre de 2026</p>
+<p>Al jugar Michi Aventura aceptas estos términos.</p>
+<h2>LICENCIA</h2>
+<p>Alqenix Games te concede una licencia personal, gratuita, no exclusiva e intransferible para jugar en tus dispositivos con fines no comerciales.</p>
+<h2>NO ESTA PERMITIDO</h2>
+<p>Vender, redistribuir, descompilar para copiar o publicar el juego o sus recursos como propios, salvo lo que permita la ley.</p>
+<h2>PROPIEDAD INTELECTUAL</h2>
+<p>Personajes, gráficos, niveles y música son de Alqenix Games, salvo los recursos de terceros indicados en Créditos.</p>
+<h2>TIENDA</h2>
+<p>Los peces y las skins no tienen valor monetario, no se canjean por dinero y se pierden si borras los datos del juego. Los peces que se ganan viendo videos dependen de que haya anuncios disponibles.</p>
+<h2>SIN GARANTIAS</h2>
+<p>El juego se ofrece "tal cual". En la medida permitida por la ley, no somos responsables de daños por su uso, incluida la pérdida del progreso.</p>
+</section>
+<section data-p="cred" hidden>
+<h2>CREDITOS</h2>
+<p><b>Desarrollo, diseño, niveles, gráficos y música</b><br>Alqenix Games</p>
+<p><b>Fuente "Press Start 2P"</b><br>Por CodeMan38 (Cody Boisclair). Licencia SIL Open Font License 1.1.</p>
+<p><b>Tecnología</b><br>HTML5 Canvas y JavaScript, empaquetado para Android.</p>
+<p>¡Gracias por jugar!</p>
+</section>
+</div>
+<div class="if"><button id="iads" hidden style="margin:0 0 10px">AJUSTES DE ANUNCIOS</button><br>Alqenix Games - alqenix@gmail.com<br>Versión completa: <a id="ilk" href="https://sites.google.com/view/alqenix-games" target="_blank" rel="noopener">sites.google.com/view/alqenix-games</a></div>
+</div>
+</div>
+<script>
+/* Panel INFO (privacidad, términos y créditos) */
+(()=>{const P=document.getElementById('info'),B=document.getElementById('ibd'),tabs=[...P.querySelectorAll('[role=tab]')];let last=null;
+function tab(t){tabs.forEach(b=>b.setAttribute('aria-selected',b.dataset.t===t));B.querySelectorAll('section').forEach(s=>s.hidden=s.dataset.p!==t);B.scrollTop=0}
+function open(t){last=document.activeElement;tab(t||'priv');const ia=document.getElementById('iads');try{ia.hidden=!(window.MichiAds&&MichiAds.privacyOptionsRequired())}catch(e){ia.hidden=true}P.hidden=false;document.getElementById('ixc').focus({preventScroll:true});B.scrollTop=0;requestAnimationFrame(()=>{B.scrollTop=0})}
+document.getElementById('iads').addEventListener('click',()=>{try{MichiAds.showPrivacyOptions()}catch(e){}});
+function close(){P.hidden=true;try{last&&last.focus()}catch(e){}}
+window.openInfo=open;window.__infoOpen=()=>!P.hidden;
+tabs.forEach(b=>b.addEventListener('click',()=>tab(b.dataset.t)));
+document.getElementById('ixc').addEventListener('click',close);
+P.addEventListener('click',e=>{if(e.target===P)close()});
+['pointerdown','pointerup','touchstart','touchend','mousedown','mouseup'].forEach(ev=>P.addEventListener(ev,e=>e.stopPropagation()));
+addEventListener('keydown',e=>{if(P.hidden)return;if(e.key==='Escape'||e.key==='Backspace'){close()}else if(e.key==='ArrowLeft'||e.key==='ArrowRight'){const i=tabs.findIndex(b=>b.getAttribute('aria-selected')==='true');tab(tabs[(i+(e.key==='ArrowRight'?1:tabs.length-1))%tabs.length].dataset.t)}else if(e.key==='ArrowDown'){B.scrollTop+=60}else if(e.key==='ArrowUp'){B.scrollTop-=60}else return;e.preventDefault();e.stopImmediatePropagation()},true);
+})();
+</script>
+</body>
+</html>

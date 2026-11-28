@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.Michi" parent="android:Theme.DeviceDefault.NoActionBar.Fullscreen">
+        <item name="android:windowBackground">@color/michi_bg</item>
+        <item name="android:statusBarColor">@color/michi_bg</item>
+        <item name="android:navigationBarColor">@color/michi_bg</item>
+    </style>
+</resources>

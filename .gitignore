@@ -1,0 +1,19 @@
+# Secretos de firma: NUNCA subir
+android/keystore.properties
+*.jks
+*.keystore
+token.txt
+
+# Compilaciones y caches
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/.idea/
+*.iml
+.DS_Store
+
+# Paquetes generados para Play (se pueden recompilar)
+publicar/
+*.aab
+*.apk
